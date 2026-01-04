@@ -1,0 +1,1 @@
+UUh I just explain how to dupe guns for both of my weapon exploits, and have circuit that showcases 1 of methods

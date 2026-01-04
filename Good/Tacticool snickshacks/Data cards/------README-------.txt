@@ -1,0 +1,1 @@
+Once upon a time I wanted to try some "data cards" shenigans, I couldnt understand how to do math because im rusty, I wanted to make my own currency with cards and crash the stations economy.
